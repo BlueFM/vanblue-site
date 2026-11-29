@@ -1,0 +1,1115 @@
+{
+  "environment": "local-built-public-fixture (not the live server)",
+  "routes": [
+    {
+      "route": "/",
+      "width": 1440,
+      "scroll": 1440,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/papers/",
+      "width": 1440,
+      "scroll": 1440,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/papers/cascaded-inertia-sgd/",
+      "width": 1440,
+      "scroll": 1440,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/papers/mmwave-cell-free-access/",
+      "width": 1440,
+      "scroll": 1440,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/papers/meta-integration-enhanced-optimizer/",
+      "width": 1440,
+      "scroll": 1440,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/research/",
+      "width": 1440,
+      "scroll": 1440,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/research/diesgd/",
+      "width": 1440,
+      "scroll": 1440,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/research/mieo/",
+      "width": 1440,
+      "scroll": 1440,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/projects/",
+      "width": 1440,
+      "scroll": 1440,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/projects/vanblue-site/",
+      "width": 1440,
+      "scroll": 1440,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/projects/tarot/",
+      "width": 1440,
+      "scroll": 1440,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/share/",
+      "width": 1440,
+      "scroll": 1440,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/share/paperscorer/",
+      "width": 1440,
+      "scroll": 1440,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/blog/",
+      "width": 1440,
+      "scroll": 1440,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/blog/optimizer-zoo/",
+      "width": 1440,
+      "scroll": 1440,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/cv/",
+      "width": 1440,
+      "scroll": 1440,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/ccf-deadlines/",
+      "width": 1440,
+      "scroll": 1440,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/lab/",
+      "width": 1440,
+      "scroll": 1440,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/404.html",
+      "width": 1440,
+      "scroll": 1440,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "scroll": 390,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/papers/",
+      "width": 390,
+      "scroll": 390,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/papers/cascaded-inertia-sgd/",
+      "width": 390,
+      "scroll": 390,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/papers/mmwave-cell-free-access/",
+      "width": 390,
+      "scroll": 390,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/papers/meta-integration-enhanced-optimizer/",
+      "width": 390,
+      "scroll": 390,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/research/",
+      "width": 390,
+      "scroll": 390,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/research/diesgd/",
+      "width": 390,
+      "scroll": 390,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/research/mieo/",
+      "width": 390,
+      "scroll": 390,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/projects/",
+      "width": 390,
+      "scroll": 390,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/projects/vanblue-site/",
+      "width": 390,
+      "scroll": 390,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/projects/tarot/",
+      "width": 390,
+      "scroll": 390,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/share/",
+      "width": 390,
+      "scroll": 390,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/share/paperscorer/",
+      "width": 390,
+      "scroll": 390,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/blog/",
+      "width": 390,
+      "scroll": 390,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/blog/optimizer-zoo/",
+      "width": 390,
+      "scroll": 390,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/cv/",
+      "width": 390,
+      "scroll": 390,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/ccf-deadlines/",
+      "width": 390,
+      "scroll": 390,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/lab/",
+      "width": 390,
+      "scroll": 390,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    },
+    {
+      "route": "/404.html",
+      "width": 390,
+      "scroll": 390,
+      "small": [],
+      "overflow": [],
+      "minimumFont": 12,
+      "h1": 1,
+      "portrait": 1,
+      "fonts": [
+        {
+          "family": "Fraunces",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ],
+      "navSize": 16,
+      "bodyFont": "Fraunces, Georgia, \"Noto Serif SC\", \"Songti SC\", serif"
+    }
+  ],
+  "responsive": [
+    {
+      "route": "/",
+      "width": 320,
+      "scroll": 320,
+      "minimumFont": 12
+    },
+    {
+      "route": "/papers/",
+      "width": 320,
+      "scroll": 320,
+      "minimumFont": 12
+    },
+    {
+      "route": "/ccf-deadlines/",
+      "width": 320,
+      "scroll": 320,
+      "minimumFont": 12
+    },
+    {
+      "route": "/lab/",
+      "width": 320,
+      "scroll": 320,
+      "minimumFont": 12
+    },
+    {
+      "route": "/",
+      "width": 375,
+      "scroll": 375,
+      "minimumFont": 12
+    },
+    {
+      "route": "/papers/",
+      "width": 375,
+      "scroll": 375,
+      "minimumFont": 12
+    },
+    {
+      "route": "/ccf-deadlines/",
+      "width": 375,
+      "scroll": 375,
+      "minimumFont": 12
+    },
+    {
+      "route": "/lab/",
+      "width": 375,
+      "scroll": 375,
+      "minimumFont": 12
+    },
+    {
+      "route": "/",
+      "width": 640,
+      "scroll": 640,
+      "minimumFont": 12
+    },
+    {
+      "route": "/papers/",
+      "width": 640,
+      "scroll": 640,
+      "minimumFont": 12
+    },
+    {
+      "route": "/ccf-deadlines/",
+      "width": 640,
+      "scroll": 640,
+      "minimumFont": 12
+    },
+    {
+      "route": "/lab/",
+      "width": 640,
+      "scroll": 640,
+      "minimumFont": 12
+    },
+    {
+      "route": "/",
+      "width": 840,
+      "scroll": 840,
+      "minimumFont": 12
+    },
+    {
+      "route": "/papers/",
+      "width": 840,
+      "scroll": 840,
+      "minimumFont": 12
+    },
+    {
+      "route": "/ccf-deadlines/",
+      "width": 840,
+      "scroll": 840,
+      "minimumFont": 12
+    },
+    {
+      "route": "/lab/",
+      "width": 840,
+      "scroll": 840,
+      "minimumFont": 12
+    },
+    {
+      "route": "/",
+      "width": 841,
+      "scroll": 841,
+      "minimumFont": 12
+    },
+    {
+      "route": "/papers/",
+      "width": 841,
+      "scroll": 841,
+      "minimumFont": 12
+    },
+    {
+      "route": "/ccf-deadlines/",
+      "width": 841,
+      "scroll": 841,
+      "minimumFont": 12
+    },
+    {
+      "route": "/lab/",
+      "width": 841,
+      "scroll": 841,
+      "minimumFont": 12
+    },
+    {
+      "route": "/",
+      "width": 900,
+      "scroll": 900,
+      "minimumFont": 12
+    },
+    {
+      "route": "/papers/",
+      "width": 900,
+      "scroll": 900,
+      "minimumFont": 12
+    },
+    {
+      "route": "/ccf-deadlines/",
+      "width": 900,
+      "scroll": 900,
+      "minimumFont": 12
+    },
+    {
+      "route": "/lab/",
+      "width": 900,
+      "scroll": 900,
+      "minimumFont": 12
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "scroll": 1024,
+      "minimumFont": 12
+    },
+    {
+      "route": "/papers/",
+      "width": 1024,
+      "scroll": 1024,
+      "minimumFont": 12
+    },
+    {
+      "route": "/ccf-deadlines/",
+      "width": 1024,
+      "scroll": 1024,
+      "minimumFont": 12
+    },
+    {
+      "route": "/lab/",
+      "width": 1024,
+      "scroll": 1024,
+      "minimumFont": 12
+    },
+    {
+      "route": "/",
+      "width": 1920,
+      "scroll": 1920,
+      "minimumFont": 12
+    },
+    {
+      "route": "/papers/",
+      "width": 1920,
+      "scroll": 1920,
+      "minimumFont": 12
+    },
+    {
+      "route": "/ccf-deadlines/",
+      "width": 1920,
+      "scroll": 1920,
+      "minimumFont": 12
+    },
+    {
+      "route": "/lab/",
+      "width": 1920,
+      "scroll": 1920,
+      "minimumFont": 12
+    }
+  ],
+  "errors": [],
+  "startedAt": "2026-11-29T14:22:07.526Z",
+  "ok": true,
+  "finishedAt": "2026-11-29T14:23:55.226Z"
+}

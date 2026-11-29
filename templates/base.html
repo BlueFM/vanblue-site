@@ -20,7 +20,11 @@
 <meta name="description" content="{% block description %}{{ config.description }}{% endblock description %}">
 <meta name="author" content="{{ trans(key='author', lang=lang) }}">
 <meta name="theme-color" content="#201828">
-<link rel="icon" href="{{ get_url(path='favicon.svg') }}" type="image/svg+xml">
+<link rel="icon" href="{{ get_url(path='favicon.ico', cachebust=true) }}" sizes="16x16 32x32 48x48" type="image/x-icon">
+<link rel="icon" href="{{ get_url(path='favicon-32.png', cachebust=true) }}" sizes="32x32" type="image/png">
+<link rel="icon" href="{{ get_url(path='favicon.svg', cachebust=true) }}" sizes="any" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ get_url(path='apple-touch-icon.png', cachebust=true) }}" sizes="180x180">
+<link rel="preload" href="{{ get_url(path='fonts/fraunces-400-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ get_url(path='fonts/fraunces-600-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ get_url(path='css/style.css', cachebust=true) }}">
 <link rel="stylesheet" href="{{ get_url(path='css/guardian.css', cachebust=true) }}">
@@ -55,13 +59,13 @@
 </script>
 {% block head %}{% endblock head %}
 </head>
-<body class="moonlit{% if is_home %} is-home{% endif %}">
+<body class="moonlit{% if is_home %} is-home{% endif %}{% if top == 'papers' %} is-publications{% endif %}">
 <a class="skip-link" href="#content">Skip to content</a>
 <div class="night-sky" aria-hidden="true"></div>
 <header class="masthead">
   <div class="masthead__inner">
     <a class="masthead__brand" href="{{ get_url(path='@/_index.md') }}">
-      <img class="brand-sigil" src="{{ get_url(path='favicon.svg') }}" alt="" width="32" height="38">
+      <img class="brand-sigil" src="{{ get_url(path='favicon.svg', cachebust=true) }}" alt="" width="32" height="38">
       <span><span class="brand-name">{{ trans(key="site_brand", lang=lang) }}</span><span class="brand-caption">A researcher's grimoire</span></span>
     </a>
     <button class="book-nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>Index <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
@@ -115,5 +119,6 @@
 <script src="{{ get_url(path='js/guardian.js', cachebust=true) }}" defer></script>
 <script src="{{ get_url(path='js/grimoire.js', cachebust=true) }}" defer></script>
 <script src="{{ get_url(path='js/ddl-when.js', cachebust=true) }}" defer></script>
+<script src="{{ get_url(path='js/navigation.js', cachebust=true) }}" defer></script>
 </body>
 </html>

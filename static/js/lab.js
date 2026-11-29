@@ -1,11 +1,40 @@
 /* Loss-landscape playground for /lab/.
    Two inverted Gaussian wells plus a shallow bowl; three update rules start
    from the same point and run the same number of steps. */
-(function () {
+(function (mount) {
   'use strict';
 
-  var canvas = document.getElementById('lab-canvas');
-  if (!canvas) return;
+  var current = null;
+  var api = { init: init, destroy: destroy };
+
+  function destroy() {
+    if (current) current.destroy();
+    current = null;
+    return api;
+  }
+
+  function init() {
+    var canvas = document.getElementById('lab-canvas');
+    if (current && current.root === canvas) return api;
+    destroy();
+    if (canvas) {
+      current = mount(canvas);
+      current.root = canvas;
+    }
+    return api;
+  }
+
+  window.Lab = api;
+  init();
+})(function (canvas) {
+  'use strict';
+  var active = true;
+  var cleanups = [];
+
+  function listen(target, type, handler) {
+    target.addEventListener(type, handler);
+    cleanups.push(function () { target.removeEventListener(type, handler); });
+  }
 
   var ctx = canvas.getContext('2d');
   var field = document.createElement('canvas');
@@ -376,7 +405,7 @@
 
   function tick() {
     raf = 0;
-    if (!playing) return;
+    if (!active || !playing) return;
     for (var i = 0; i < steps; i++) stepAll();
     draw();
     renderStats();
@@ -415,16 +444,16 @@
     draw();
   }
 
-  playBtn.addEventListener('click', function () {
+  listen(playBtn, 'click', function () {
     if (playing) pause(); else play();
   });
 
-  resetBtn.addEventListener('click', function () {
+  listen(resetBtn, 'click', function () {
     pause();
     reset();
   });
 
-  speedInput.addEventListener('input', function () {
+  listen(speedInput, 'input', function () {
     steps = parseInt(speedInput.value, 10) || 1;
   });
 
@@ -439,7 +468,7 @@
   }
 
   toggles.forEach(function (b) {
-    b.addEventListener('click', function () {
+    listen(b, 'click', function () {
       visible[b.dataset.key] = !visible[b.dataset.key];
       paintToggles();
       draw();
@@ -450,6 +479,7 @@
   paintToggles();
 
   var dragging = false;
+  var dragPointer = null;
 
   function moveStart(ev) {
     var rect = canvas.getBoundingClientRect();
@@ -460,32 +490,45 @@
     reset();
   }
 
-  canvas.addEventListener('pointerdown', function (ev) {
+  listen(canvas, 'pointerdown', function (ev) {
     dragging = true;
+    dragPointer = ev.pointerId;
     if (canvas.setPointerCapture) canvas.setPointerCapture(ev.pointerId);
     moveStart(ev);
   });
 
-  canvas.addEventListener('pointermove', function (ev) {
+  listen(canvas, 'pointermove', function (ev) {
     if (dragging) moveStart(ev);
   });
 
-  canvas.addEventListener('pointerup', function () {
+  function stopDragging() {
     dragging = false;
-  });
+    dragPointer = null;
+  }
 
-  canvas.addEventListener('pointercancel', function () {
-    dragging = false;
-  });
+  listen(canvas, 'pointerup', stopDragging);
+  listen(canvas, 'pointercancel', stopDragging);
+  listen(canvas, 'lostpointercapture', stopDragging);
 
   var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   resize();
   reset();
-  window.addEventListener('resize', function () {
+  listen(window, 'resize', function () {
     resize();
     draw();
   });
   if (!reduced) play();
 
-})();
+  return {
+    destroy: function () {
+      active = false;
+      pause();
+      cleanups.forEach(function (cleanup) { cleanup(); });
+      if (dragPointer !== null && canvas.hasPointerCapture && canvas.hasPointerCapture(dragPointer)) {
+        try { canvas.releasePointerCapture(dragPointer); } catch (_) { /* Already released. */ }
+      }
+      stopDragging();
+    }
+  };
+});

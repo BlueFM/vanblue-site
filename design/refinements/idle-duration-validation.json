@@ -1,0 +1,159 @@
+{
+  "environment": "local final Zola build after idle-duration extension, not the live server",
+  "scale": 2,
+  "durations": {
+    "slow-blink": 2600,
+    "double-blink": 2500,
+    "look": 7200,
+    "tail": 5600,
+    "stretch": 4800,
+    "shake": 2200,
+    "doze": 9600
+  },
+  "checks": [
+    "desktop: seven gestures last 2× as long; blink frames and CSS timelines scale together, old deadlines no longer end them, new deadlines clean up; cooldown unchanged",
+    "desktop: a doze already beyond its old 4.8s limit survives page navigation with the same cat and original progress/deadline",
+    "desktop: casting/settings still interrupt immediately; reduced motion cancels and suppresses longer gestures",
+    "mobile: seven gestures last 2× as long; blink frames and CSS timelines scale together, old deadlines no longer end them, new deadlines clean up; cooldown unchanged",
+    "mobile: a doze already beyond its old 4.8s limit survives page navigation with the same cat and original progress/deadline",
+    "mobile: casting/settings still interrupt immediately; reduced motion cancels and suppresses longer gestures"
+  ],
+  "evidence": [
+    {
+      "mobile": false,
+      "id": "slow-blink",
+      "ms": 2600,
+      "css": 2600,
+      "frames": [
+        2,
+        0
+      ]
+    },
+    {
+      "mobile": false,
+      "id": "double-blink",
+      "ms": 2500,
+      "css": 2500,
+      "frames": [
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "mobile": false,
+      "id": "look",
+      "ms": 7199.999999999999,
+      "css": 7200,
+      "frames": [],
+      "animationMs": 7200
+    },
+    {
+      "mobile": false,
+      "id": "tail",
+      "ms": 5600,
+      "css": 5600,
+      "frames": [],
+      "animationMs": 5600
+    },
+    {
+      "mobile": false,
+      "id": "stretch",
+      "ms": 4800,
+      "css": 4800,
+      "frames": [],
+      "animationMs": 4800
+    },
+    {
+      "mobile": false,
+      "id": "shake",
+      "ms": 2200,
+      "css": 2200,
+      "frames": [],
+      "animationMs": 2200
+    },
+    {
+      "mobile": false,
+      "id": "doze",
+      "ms": 9600,
+      "css": 9600,
+      "frames": [],
+      "animationMs": 9600
+    },
+    {
+      "mobile": true,
+      "id": "slow-blink",
+      "ms": 2600,
+      "css": 2600,
+      "frames": [
+        2,
+        0
+      ]
+    },
+    {
+      "mobile": true,
+      "id": "double-blink",
+      "ms": 2500.0000000000005,
+      "css": 2500,
+      "frames": [
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "mobile": true,
+      "id": "look",
+      "ms": 7200.000000000001,
+      "css": 7200,
+      "frames": [],
+      "animationMs": 7200
+    },
+    {
+      "mobile": true,
+      "id": "tail",
+      "ms": 5599.999999999998,
+      "css": 5600,
+      "frames": [],
+      "animationMs": 5600
+    },
+    {
+      "mobile": true,
+      "id": "stretch",
+      "ms": 4800,
+      "css": 4800,
+      "frames": [],
+      "animationMs": 4800
+    },
+    {
+      "mobile": true,
+      "id": "shake",
+      "ms": 2200,
+      "css": 2200,
+      "frames": [],
+      "animationMs": 2200
+    },
+    {
+      "mobile": true,
+      "id": "doze",
+      "ms": 9600,
+      "css": 9600,
+      "frames": [],
+      "animationMs": 9600
+    }
+  ],
+  "errors": [],
+  "sourceArtifactSHA256": {
+    "css/style.css": "8d617751b2af7adc3e64b196483b3dcdb28fed84c010238ec07862b5f9d59b90",
+    "css/guardian.css": "b8945ec2750e1afcc1dc60adb0b5b6677a0bbdeb08c7c00b22635c7887542621",
+    "css/moonlit.css": "dbb8e8166abfab94ad8b2ccbf6943c8aac8bc7b4b9073d5b3cc420a95a520c47",
+    "js/guardian.js": "ba28cef8af0eb0caa8fba8da30262114b15647fbe7697ba685f11457d11a2139",
+    "js/grimoire.js": "2f908f0f4e18c26c7ee2b7dd52ffbdf4ba3737b363f5f32c8af1912a7c503418",
+    "js/navigation.js": "30ff6ffff95503ac562570930546cfeaaed12cc3eb3c28c45d4c131c01d31e29",
+    "js/deadlines.js": "199caa1b73f1697b5e9df4182dbbcfbd593cce96e437b9747ea0063207632335",
+    "js/lab.js": "df7dca06bc83a8ba979e930c876c57fb0b0b7842d0357333e131c0e35d9b83c6",
+    "js/ddl-when.js": "25c7326db805d32996dc05a7de2d4d9713bbc2a84cae7c74597aa72816f7cb54",
+    "fonts/fraunces-400-latin.woff2": "9e494fb4b14d43a6b740a10ce429f3c818e0ad2182bc16a76a569e47c448cb1a",
+    "fonts/fraunces-600-latin.woff2": "170a928c701ef00e4b91105f870dd2c764b9ddb0c725cda6e71de576a8e72a00"
+  }
+}

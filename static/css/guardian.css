@@ -346,17 +346,17 @@
 
 .guardian-eyebrow { display: flex; align-items: center; gap: 7px; padding-right: 14px; }
 .guardian-eyebrow > span:first-child { color: #9b72a0; font-size: 21px; line-height: 1; }
-.guardian-name { color: #8b7387; font-size: 9px; line-height: 1.4; font-weight: 700; letter-spacing: 0.14em; }
+.guardian-name { color: #8b7387; font-size: 12px; line-height: 1.4; font-weight: 700; letter-spacing: 0.14em; }
 .guardian-eyebrow i { width: 5px; height: 5px; border-radius: 50%; background: #a3bf99; }
 .guardian-panel-close { position: absolute; right: 7px; top: 7px; }
-.guardian-spell-name { margin: 12px 0 -3px; color: var(--spell-ink, #8865a7); font-size: 9px; line-height: 1.5; font-weight: 600; letter-spacing: 0.09em; }
+.guardian-spell-name { margin: 12px 0 -3px; color: var(--spell-ink, #8865a7); font-size: 12px; line-height: 1.5; font-weight: 600; letter-spacing: 0.09em; }
 .guardian-message { margin: 11px 0 10px; color: var(--pet-ink); font-size: 14px; line-height: 1.65; }
-.guardian-stats { margin: 0 0 12px; color: var(--pet-muted); font-size: 10px; line-height: 1.6; font-variant-numeric: tabular-nums; }
+.guardian-stats { margin: 0 0 12px; color: var(--pet-muted); font-size: 12px; line-height: 1.6; font-variant-numeric: tabular-nums; }
 .guardian-spell-picker { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; margin-top: 12px; }
 .guardian-spell-picker button {
   display: flex; align-items: center; justify-content: flex-start; gap: 7px;
   min-height: 44px; padding: 8px; border: 1px solid var(--pet-line); border-radius: 8px;
-  color: var(--pet-muted); background: transparent; font-size: 10px; line-height: 1.35; text-align: left; cursor: pointer;
+  color: var(--pet-muted); background: transparent; font-size: 12px; line-height: 1.35; text-align: left; cursor: pointer;
 }
 .guardian-spell-picker svg { flex: 0 0 18px; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.3; stroke-linejoin: round; stroke-linecap: round; }
 .guardian-spell-picker button:hover { background: #f7f1f4; }
@@ -375,7 +375,7 @@
   padding: 7px 10px;
   border: 1px solid var(--pet-line);
   border-radius: 7px;
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.3;
   cursor: pointer;
 }
@@ -385,7 +385,7 @@
 .guardian-cast:hover { background: #e8dbe9; border-color: #d9c7da; }
 .guardian-roam { background: transparent; color: #7e6c7b; }
 .guardian-roam:hover { background: #f7f1f4; }
-.guardian-help { margin: 11px 0 0; color: var(--pet-muted); font-size: 10px; line-height: 1.5; }
+.guardian-help { margin: 11px 0 0; color: var(--pet-muted); font-size: 12px; line-height: 1.5; }
 
 .guardian-toggle {
   position: fixed;
@@ -417,7 +417,7 @@
   .guardian-bubble { padding: 16px; }
   .guardian-actions button { min-height: 44px; padding-inline: 12px; font-size: 12px; }
   .guardian-panel-close { width: 36px; height: 36px; }
-  .guardian-hint { font-size: 11px; padding: 6px 10px; }
+  .guardian-hint { font-size: 12px; padding: 6px 10px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

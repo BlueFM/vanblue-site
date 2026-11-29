@@ -2,18 +2,19 @@
 
 这是 vanblue.online 的完整 Zola 新模板：暮紫夜空、暖纸阅读区、星图藏书票、章节式学术内容，以及保留原有交互的巫师猫。无需 npm、React 或 Sass 即可构建。
 
-**本轮在 `feat/moonlit-grimoire` 分支制作；交付模板不代表已经替换线上站点。**
+**初版已于 2026-11-28 随 `dfc33cc` 正式上线。2026-11-29 细化版已获用户授权直接发布；本地预览 / 验证不是发布成功证明，线上状态以对应工作流与实际站点为准。**
 
 ## 先看什么
 
-- `design/ui-board.png`：完整 UI 设计板，含首屏、tokens、字体与组件状态。
+- [最新风格交接指南](<docs/moonlit-style-handoff.md>)：当前头像、字体、12px 字号下限与跨页保留猫咪的规则。优先于初版截图中的旧细节。
+- `design/ui-board.png`：初版 UI 设计板，含首屏、tokens、字体与组件状态。
 - `design/home-desktop.png` / `design/home-mobile.png`：实际 Zola 构建页面的桌面与手机首屏。
 - `design/home-desktop-full.png`：完整首页长图。
 - `design/offline-home.html`：可双击的自包含离线首页预览；无需联网下载字体、图片或脚本。
 - `docs/magic-style-research.md`：九个真实网站／设计案例的调研、来源及核验边界。
 - `docs/moonlit-ui.md`：完整页面族、响应式、交互和可访问性设计规范。
 
-离线首页用于审阅设计：站内导航仍指向当前正式网站，不假装是已部署的新站。它不查询线上猫咪状态或访问统计；正式站状态逻辑不受影响。要查看全部新页面及真实的站内跳转，请运行 Zola 预览。
+初版离线首页仅用于审阅初版设计：站内导航仍指向当前正式网站，不假装是已部署的新站。它不查询线上猫咪状态或访问统计；正式站状态逻辑不受影响。完整视觉/内容可用下面的 Zola 开发预览；验证猫咪跨页连续性请使用生产形态的静态预览。
 
 ## 本地运行完整网站
 
@@ -37,6 +38,18 @@ zola build
 # Output: public/
 ```
 
+### 验证猫咪跨页连续性
+
+Zola 开发服务器会注入热重载脚本，不属于正式站脚本白名单；安全导航层会对这类页面回退原生导航。不要据此误判正式静态站的猫咪连续性。先停止开发服务器，再从项目根目录运行：
+
+```bash
+zola build --base-url http://127.0.0.1:1111
+python -m http.server 1111 --directory public
+# Open http://127.0.0.1:1111 and use ordinary internal links.
+```
+
+这只是在本机提供静态产物，不会修改正式站。修改代码后重新构建；静态预览没有服务器实时访问统计。部署时仍以原有 CI 的正常 `zola build` 为准。
+
 `public/` 是生成产物，不直接编辑。`design/` 与 `docs/` 不会被 Zola 当成正式内容发布；线上页面只引用 `static/` 中的素材。
 
 ## 内容与主题入口
@@ -50,15 +63,17 @@ zola build
 | 首页布局 | `templates/index.html` |
 | 页眉、页脚与内页纸面 | `templates/base.html` |
 | 原创星图与装饰 | `static/img/moonlit/` |
-| 导航与三个轻量彩蛋 | `static/js/grimoire.js` |
-| 猫与法术设置行为 | `static/js/guardian.js`，本轮不更改其既有逻辑 |
+| 手机菜单与三个轻量彩蛋 | `static/js/grimoire.js` |
+| 切页时保留原猫咪实例与动画 | [navigation.js](<static/js/navigation.js>)；页面脚本具备 init / destroy 生命周期 |
+| 首页 / 侧栏统一星环头像 | [portrait.html](<templates/partials/portrait.html>) 与 [exlibris.html](<templates/partials/exlibris.html>) |
+| 猫与法术设置行为 | `static/js/guardian.js`，保留原有交互逻辑；七种待机动作时长延长至原来的 2 倍，触发间隔不变 |
 | 鱼的实色、深轮廓和光晕 | `static/css/guardian.css` 的 fish / trail / sparks 规则 |
 
-Fraunces 只有一个约 35 KB 的本地 WOFF2 文件；来源与 SIL OFL 保存在 `static/fonts/`。新星图、书与羽笔、favicon 为原创 SVG；没有复制参考站的角色、纹样、照片或音乐。
+Fraunces 使用本地 400 / 600 两个 Latin WOFF2，各约 35 KB；覆盖主要正文、导航、标题与控件。界面文字不低于 12px，出版物暂用系统 Times New Roman / Times，代码与科学公式保留专用字体。来源与 SIL OFL 见[字体说明](<static/fonts/SOURCES.md>)。星图、书与羽笔、favicon 为原创 SVG；没有复制参考站的角色、纹样、照片或音乐。
 
 ## 三个小彩蛋
 
-1. 点击首页头像的藏书印：星图短暂点亮。
+1. 点击首页或侧栏的星环头像：星图短暂点亮；两处共用组件。
 2. 点击页脚 “A note from the margins”：在原处翻到下一句边注。
 3. 点击页脚星星，或在非输入区键入小写 `lumos`：一次有限星光。
 

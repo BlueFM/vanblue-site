@@ -1,9 +1,42 @@
 /* Deadline table for /deadlines/. Data: static/data/ccf-deadlines.json (CCFDDL, MIT). */
-(function () {
+(function (mount) {
   'use strict';
 
-  var app = document.getElementById('ddl-app');
-  if (!app) return;
+  var current = null;
+  var api = { init: init, destroy: destroy, ready: Promise.resolve() };
+
+  function destroy() {
+    if (current) current.destroy();
+    current = null;
+    api.ready = Promise.resolve();
+    return api;
+  }
+
+  function init() {
+    var app = document.getElementById('ddl-app');
+    if (current && current.root === app) return api;
+    destroy();
+    if (app) {
+      current = mount(app);
+      current.root = app;
+      api.ready = current.ready;
+    }
+    return api;
+  }
+
+  window.Deadlines = api;
+  init();
+})(function (app) {
+  'use strict';
+  var active = true;
+  var timer = 0;
+  var controller = window.AbortController ? new AbortController() : null;
+  var cleanups = [];
+
+  function listen(target, type, handler) {
+    target.addEventListener(type, handler);
+    cleanups.push(function () { target.removeEventListener(type, handler); });
+  }
 
   var body = document.getElementById('ddl-body');
   var countEl = document.getElementById('ddl-count');
@@ -58,7 +91,7 @@
     if (state.rank) p.set('rank', state.rank);
     if (state.past) p.set('past', '1');
     var qs = p.toString();
-    history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
+    history.replaceState(history.state, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
   }
 
   function matches(e) {
@@ -88,10 +121,13 @@
 
     body.textContent = '';
     var frag = document.createDocumentFragment();
+    var rowIds = new Set();
 
     list.forEach(function (e) {
       var tr = document.createElement('tr');
       tr.dataset.id = e.id;
+      // Multiple submission rounds may share a venue ID; anchor the first only.
+      if (!rowIds.has(e.id)) { tr.id = e.id; rowIds.add(e.id); }
       if (e.ts * 1000 < now) tr.classList.add('is-past');
       else if (e.ts * 1000 - now < 7 * DAY) tr.classList.add('is-soon');
 
@@ -151,20 +187,27 @@
   }
 
   function updateLeft() {
-    Array.prototype.forEach.call(document.querySelectorAll('.ddl-left[data-ts]'), function (el) {
+    if (!active) return;
+    Array.prototype.forEach.call(app.querySelectorAll('.ddl-left[data-ts]'), function (el) {
       el.textContent = leftText(+el.dataset.ts);
     });
   }
 
   function jumpToHash() {
-    var id = decodeURIComponent(location.hash.replace('#', ''));
-    if (!id) return;
-    var row = body.querySelector('[data-id="' + id.replace(/"/g, '\\"') + '"]');
+    var id;
+    try { id = decodeURIComponent(location.hash.replace('#', '')); }
+    catch (_) { return; }
+    body.querySelectorAll('.is-target').forEach(function (row) { row.classList.remove('is-target'); });
+    if (!id || !entries.some(function (e) { return e.id === id; })) return;
+    function findRow() {
+      return Array.prototype.find.call(body.rows, function (row) { return row.dataset.id === id; });
+    }
+    var row = findRow();
     if (!row && !state.past) {
       state.past = true;
       pastBox.checked = true;
       render();
-      row = body.querySelector('[data-id="' + id.replace(/"/g, '\\"') + '"]');
+      row = findRow();
     }
     if (row) {
       row.scrollIntoView({ block: 'center' });
@@ -172,39 +215,55 @@
     }
   }
 
-  fetch('/data/ccf-deadlines.json')
-    .then(function (r) { return r.json(); })
+  var ready = fetch('/data/ccf-deadlines.json', { signal: controller ? controller.signal : undefined })
+    .then(function (r) {
+      if (!r.ok) throw new Error('Deadline data unavailable');
+      return r.json();
+    })
     .then(function (data) {
+      if (!active) return;
       entries = data.entries || [];
       app.hidden = false;
       readState();
       render();
       jumpToHash();
-      setInterval(updateLeft, 60000);
+      timer = setInterval(updateLeft, 60000);
     })
     .catch(function () {
+      if (!active) return;
       app.hidden = false;
       countEl.textContent = 'Could not load the deadline data.';
     });
 
-  input.addEventListener('input', function () {
+  listen(window, 'hashchange', jumpToHash);
+  listen(input, 'input', function () {
     state.q = input.value.trim();
     writeState();
     render();
   });
 
-  pastBox.addEventListener('change', function () {
+  listen(pastBox, 'change', function () {
     state.past = pastBox.checked;
     writeState();
     render();
   });
 
   chips.forEach(function (chip) {
-    chip.addEventListener('click', function () {
+    listen(chip, 'click', function () {
       state.rank = chip.dataset.rank;
       chips.forEach(function (c) { c.classList.toggle('is-on', c === chip); });
       writeState();
       render();
     });
   });
-})();
+
+  return {
+    ready: ready,
+    destroy: function () {
+      active = false;
+      if (controller) controller.abort();
+      clearInterval(timer);
+      cleanups.forEach(function (cleanup) { cleanup(); });
+    }
+  };
+});

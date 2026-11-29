@@ -1,9 +1,8 @@
 <aside class="sidebar" aria-label="About the researcher">
   <div class="sidebar__folio"><span>Ex libris / Field notes</span><img src="{{ get_url(path='img/moonlit/book-and-quill.svg') }}" alt="" width="24" height="24"></div>
   <div class="author__avatar">
-    <a href="{{ get_url(path='@/_index.md') }}" tabindex="-1">
-      <img src="{{ config.extra.photo }}" alt="{{ trans(key='author', lang=lang) }}" width="175" height="175">
-    </a>
+    {% set portrait_compact = true %}
+    {% include "partials/exlibris.html" %}
   </div>
 
   <h2 class="author__name">

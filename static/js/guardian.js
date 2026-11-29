@@ -14,13 +14,14 @@
   var PREF_KEY = 'vanblue:spell-cat:v1';
   var SPELL_IDS = ['fish', 'stars', 'shield', 'puff'];
   var IDLE_ACTIONS = {
-    'slow-blink': { duration: 1300, eyes: [[0, 200], [1, 140], [2, 420], [1, 140], [0, 400]] },
-    'double-blink': { duration: 1250, eyes: [[0, 120], [1, 70], [2, 90], [1, 70], [0, 150], [1, 70], [2, 90], [1, 70], [0, 520]] },
-    look: { duration: 3600, part: 'head' },
-    tail: { duration: 2800, part: 'tail' },
-    stretch: { duration: 2400 },
-    shake: { duration: 1100 },
-    doze: { duration: 4800, frame: 3 }
+    // Let each gesture linger; blink keyframes and CSS share the same longer timeline.
+    'slow-blink': { duration: 2600, eyes: [[0, 400], [1, 280], [2, 840], [1, 280], [0, 800]] },
+    'double-blink': { duration: 2500, eyes: [[0, 240], [1, 140], [2, 180], [1, 140], [0, 300], [1, 140], [2, 180], [1, 140], [0, 1040]] },
+    look: { duration: 7200, part: 'head' },
+    tail: { duration: 5600, part: 'tail' },
+    stretch: { duration: 4800 },
+    shake: { duration: 2200 },
+    doze: { duration: 9600, frame: 3 }
   };
   // Masks follow transparent gaps; the attachment points overlap by six pixels.
   var IDLE_PARTS = {

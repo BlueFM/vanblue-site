@@ -1,0 +1,111 @@
+{
+  "geometry": {
+    "renderer": "Chrome/158.0.8127.37 via local puppeteer-core; deviceScaleFactor=1",
+    "source_viewBox": "0 0 64 64",
+    "native_raster_sizes": [
+      16,
+      32,
+      48,
+      180
+    ],
+    "ico_header": {
+      "reserved": 0,
+      "type": 1,
+      "frame_count": 3
+    },
+    "ico_frames": [
+      {
+        "width": 16,
+        "height": 16,
+        "planes": 0,
+        "bits": 32,
+        "bytes": 1064,
+        "offset": 54
+      },
+      {
+        "width": 32,
+        "height": 32,
+        "planes": 0,
+        "bits": 32,
+        "bytes": 4136,
+        "offset": 1118
+      },
+      {
+        "width": 48,
+        "height": 48,
+        "planes": 0,
+        "bits": 32,
+        "bytes": 9256,
+        "offset": 5254
+      }
+    ],
+    "ico_roundtrip": "Every decoded 32-bit ICO frame is byte-identical to the Chrome RGBA raster at the corresponding native size.",
+    "apple_background": "Opaque #201828 backing; RGB 180x180",
+    "assets": [
+      {
+        "path": "static/favicon.svg",
+        "bytes": 600,
+        "sha256": "48bcb462d7036e4e995edde14413b9dde760ee7235bd5fcb3c5241adc71d8803"
+      },
+      {
+        "path": "static/favicon.ico",
+        "bytes": 14510,
+        "sha256": "7c325083cbe262661ac91545db818c308b6a9d1727de7d04de3f5f9f31f1f322"
+      },
+      {
+        "path": "static/favicon-32.png",
+        "bytes": 1260,
+        "sha256": "37af08997ddfa8b51e4e30dfea58fc3ade01807686eee8253325e3036243d935",
+        "size": [
+          32,
+          32
+        ],
+        "mode": "RGBA"
+      },
+      {
+        "path": "static/apple-touch-icon.png",
+        "bytes": 7365,
+        "sha256": "59b871f927b04aeb77cbbe9513ad756ea9bc6c3f7cd23a231114188c909bd168",
+        "size": [
+          180,
+          180
+        ],
+        "mode": "RGB"
+      }
+    ],
+    "preview": "D:\\ds-harness-workspace\\website\\.tmp\\favicon-size-comparison.png",
+    "visual_review": "Reviewed with read_image: native Chrome 16/32/48px PNGs, decoded ICO 16/32/48px frames, side-by-side pixel enlargement, and the 180px Apple icon. The thicker lavender V, separate gold crescent/star, and rounded gold border remain legible without clipping or added decorative detail.",
+    "browser_decode_report": "D:\\ds-harness-workspace\\website\\.tmp\\favicon-browser-check.json",
+    "frozen": true,
+    "scope": "Only the four favicon static resources and .tmp/favicon-* evidence files were written. No site build, staging, commit, push, deployment, template, CSS, JS, or documentation changes were performed."
+  },
+  "browser": {
+    "chrome": "Chrome/158.0.8127.37",
+    "decoded": [
+      {
+        "name": "favicon.svg",
+        "complete": true,
+        "naturalWidth": 150,
+        "naturalHeight": 150
+      },
+      {
+        "name": "favicon.ico",
+        "complete": true,
+        "naturalWidth": 48,
+        "naturalHeight": 48
+      },
+      {
+        "name": "favicon-32.png",
+        "complete": true,
+        "naturalWidth": 32,
+        "naturalHeight": 32
+      },
+      {
+        "name": "apple-touch-icon.png",
+        "complete": true,
+        "naturalWidth": 180,
+        "naturalHeight": 180
+      }
+    ]
+  }
+}
