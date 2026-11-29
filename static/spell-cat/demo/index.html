@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="data:,">
+  <title>Spell Cat · A little browser magic</title>
+  <link rel="stylesheet" href="../spell-cat.css">
+  <link rel="stylesheet" href="demo.css">
+  <script src="../spell-cat.js" defer></script>
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <header class="demo-header">
+    <a class="demo-brand" href="index.html" data-demo-nav>☾ Spell Cat</a>
+    <nav aria-label="Demo pages">
+      <a href="index.html" aria-current="page" data-demo-nav>Meet the companion</a>
+      <a href="second.html" data-demo-nav>Another page ↗</a>
+    </nav>
+  </header>
+  <main id="demo-content" tabindex="-1">
+    <p class="demo-eyebrow">Vanilla JavaScript · No runtime dependencies</p>
+    <h1>A little magic in<br>the page margins.</h1>
+    <p class="demo-lead">A standalone browser companion with the same spell interactions and gentle idle gestures, using a neutral geometric code-only placeholder.</p>
+    <section class="demo-card" aria-labelledby="art-title">
+      <h2 id="art-title">Code-only placeholder</h2>
+      <p><strong>Original artwork is not distributed.</strong> This demo uses a neutral box robot generated from basic SVG geometry by the MIT-licensed code — not the original illustrated cat, a traced version, or a downloaded image. The generated placeholder may be used commercially under the code license.</p>
+      <p lang="zh-CN">此演示仅使用代码生成的中性几何占位角色，不附带、不热链原念咒猫美术，也不授予原图任何再分发许可。</p>
+    </section>
+    <section class="demo-card" aria-labelledby="try-title">
+      <h2 id="try-title">Meet your companion</h2>
+      <ul>
+        <li>Click or tap the companion to cast your selected spell. Drag to move it.</li>
+        <li>The moon opens settings, not a spell. Choosing a spell saves it and closes settings; the preview button casts it.</li>
+        <li>Hide the companion or stop its strolls independently. The moon remains available while the companion is hidden.</li>
+        <li>Keyboard: Enter or Space on the companion casts; the moon opens settings, and Escape returns focus to it.</li>
+      </ul>
+      <p lang="zh-CN">点击占位角色施放所选魔法，月亮只开设置。选择魔法不会施法；也可以单独收起角色、拖动或停止散步。组件支持中文与英文。</p>
+    </section>
+    <section class="demo-card" aria-labelledby="mount-title">
+      <h2 id="mount-title">One empty container is enough</h2>
+      <pre><code>&lt;link rel="stylesheet" href="spell-cat.css"&gt;
+&lt;div id="cat"&gt;&lt;/div&gt;
+&lt;script src="spell-cat.js"&gt;&lt;/script&gt;
+&lt;script&gt;
+  const cat = SpellCat.mount('#cat', {
+    storageKey: 'my-site:spell-cat:v1'
+  });
+&lt;/script&gt;</code></pre>
+      <p>No framework, build step, site template or status service is required. By default, the code generates its own SVG atlas and still image in memory, so even a deeply nested host page makes zero image-network or status requests. No image files are required.</p>
+      <p>You may explicitly supply <code>sprite</code> and <code>idle</code> URLs for compatible artwork that you own or have permission to use. Those external assets keep their own rights; the code license does not license them or the original cat artwork.</p>
+    </section>
+    <section class="demo-card" aria-labelledby="navigate-title">
+      <h2 id="navigate-title">A persistent companion, not a replaced canvas</h2>
+      <p>Follow the ordinary HTML link below. This demo’s small, optional <em>host</em> navigation enhancement swaps only this content area. The companion’s DOM, canvas, API object and running animation clock stay in this document.</p>
+      <p><strong>A full document refresh cannot preserve the same canvas or JavaScript realm.</strong> Local preferences can survive it, but the widget is a new instance. Spell Cat itself never intercepts your site’s links.</p>
+      <a class="demo-link" href="second.html" data-demo-nav>Take the same companion to another page →</a>
+    </section>
+  </main>
+  <aside class="demo-session" aria-label="Live document identity">
+    <h2>Same-document evidence</h2>
+    <dl>
+      <div><dt>Navigation</dt><dd id="demo-mode">Native HTML links (enhancement not running)</dd></div>
+      <div><dt>Realm token</dt><dd><code id="demo-realm">Available with JavaScript</code></dd></div>
+      <div><dt>Animation clock</dt><dd><output id="demo-clock">—</output></dd></div>
+      <div><dt>Content swaps</dt><dd><output id="demo-swaps">0</output></dd></div>
+    </dl>
+    <p id="demo-identity">The companion mounts outside the replaceable content area.</p>
+    <div class="demo-tools">
+      <button type="button" id="demo-busy">Manual busy mood</button>
+      <button type="button" id="demo-local">Use local clock</button>
+    </div>
+    <p class="demo-small">These controls call <code>setStatus()</code> locally. No external service or analytics is used.</p>
+  </aside>
+  <footer class="demo-footer">
+    <p>Code-only geometric placeholder generated by MIT-licensed code. Original cat artwork is not distributed or hotlinked.</p>
+    <p><a href="https://github.com/BlueFM/spell-cat">Source &amp; integration guide</a> · <a href="https://github.com/BlueFM/spell-cat/blob/main/ARTWORK_POLICY.md">Code and artwork permissions</a> · <a href="https://vanblue.online/projects/spell-cat/">Project notes</a></p>
+    <noscript><p>The interactive companion needs JavaScript. All page content and the links above still work as ordinary HTML.</p></noscript>
+  </footer>
+  <div id="demo-cat" data-spell-cat-manual></div>
+</body>
+</html>

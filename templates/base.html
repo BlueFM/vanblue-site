@@ -27,7 +27,7 @@
 <link rel="preload" href="{{ get_url(path='fonts/fraunces-400-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ get_url(path='fonts/fraunces-600-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ get_url(path='css/style.css', cachebust=true) }}">
-<link rel="stylesheet" href="{{ get_url(path='css/guardian.css', cachebust=true) }}">
+<link rel="stylesheet" href="{{ get_url(path='spell-cat/spell-cat.css', cachebust=true) }}">
 <link rel="stylesheet" href="{{ get_url(path='css/moonlit.css', cachebust=true) }}">
 <link rel="canonical" href="{{ current_url | default(value=config.base_url) }}">
 <link rel="alternate" type="application/atom+xml" title="{{ config.title }}" href="{{ config.base_url }}/atom.xml">
@@ -116,6 +116,7 @@
 <div class="starfall" aria-hidden="true"></div>
 <p class="grimoire-status" id="grimoire-status" role="status" aria-live="polite" aria-atomic="true"></p>
 {% include "partials/guardian.html" %}
+<script src="{{ get_url(path='spell-cat/spell-cat.js', cachebust=true) }}" defer></script>
 <script src="{{ get_url(path='js/guardian.js', cachebust=true) }}" defer></script>
 <script src="{{ get_url(path='js/grimoire.js', cachebust=true) }}" defer></script>
 <script src="{{ get_url(path='js/ddl-when.js', cachebust=true) }}" defer></script>

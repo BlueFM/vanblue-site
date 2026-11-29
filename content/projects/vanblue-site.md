@@ -95,6 +95,10 @@ stretches or dozes; these gestures reuse pieces of the same drawing. Blinks upda
 only the eyes, not the body. Reduced-motion preferences replace movement with static
 spells; hidden tabs stop the animation loop.
 
+The companion is now extracted as [Spell Cat](@/projects/spell-cat.md), a
+framework-free MIT code project. Its public demo uses a generated placeholder;
+the illustrated cat remains separate and is not distributed with that repository.
+
 The site is still flat files. A systemd timer writes one small JSON snapshot every
 minute — load average, today's unique visitors, and the age of the release symlink —
 and nginx serves it like any other asset. The cat reads that snapshot every 60 seconds,

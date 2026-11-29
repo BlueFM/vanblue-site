@@ -9,6 +9,7 @@
 
   var STATE_KEY = '__moonlitNavigation';
   var RUNTIMES = {
+    '/spell-cat/spell-cat.js': 'SpellCat',
     '/js/guardian.js': 'Guardian',
     '/js/grimoire.js': 'Grimoire',
     '/js/ddl-when.js': 'DeadlineCountdown',

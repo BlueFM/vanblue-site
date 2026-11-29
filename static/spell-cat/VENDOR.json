@@ -1,0 +1,21 @@
+{
+  "name": "spell-cat",
+  "version": "1.0.0",
+  "repository": "https://github.com/BlueFM/spell-cat",
+  "ref": "6ce92e7e3e8aa793b9316bf9ffa4372f1f5bd28e",
+  "softwareLicense": "MIT",
+  "originalArtworkBundled": false,
+  "files": {
+    "spell-cat.js": "fd87e32470cce75dc953cce95e0ae2d73743d13b2dbf063f0a4a0ddb449e1e0e",
+    "spell-cat.css": "c646ee4680332326b5fa02f3689abc05f33c7a9621b5ca8909dea0b5e07d7ae3",
+    "demo/index.html": "97e08a1ec9b7f7f2cba963cef5eb887a9888c0ae4637b89e661ef74e32004db4",
+    "demo/second.html": "aec44c3c59893e7fe78e49435d337bfcf21fdf33735992d6dbb032d9384cae6a",
+    "demo/demo.js": "a08b54dbe00896708c13d2f601a9ad363d03d37833aa7b55ee267d9634cda65c",
+    "demo/demo.css": "f50f6192bcc8343f473a69f22e60501729f437ba1009c28020977db8afc72af9",
+    "LICENSE": "a3505154e47b3c201aed18ccc3259ed22c1eecb275f1b577aa586eba7dcd048d",
+    "ARTWORK_POLICY.md": "a15581bd309689f901f60b0014f66cf616886c19436d38ce2a9ae5695ee13f5b",
+    "README.md": "c84ff90da8d36981d046512e1fbc0dc2dcc070f52f9a514942e29007dc4b8ec4",
+    "README.zh-CN.md": "5b6c679a0cb533173a7423eab3fc9c812a8f01301fee1c0fb9f39d2b5af9f094",
+    "assets/README.md": "973ffed0a6b917ca4d13dd51e0f95dd7dd5a2334e0947a049848c7f4239e57d7"
+  }
+}
