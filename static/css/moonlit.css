@@ -328,7 +328,7 @@ hr { border-color: var(--rule-strong); }
 .ddl-table td { border-color: var(--rule); }
 .ddl-table tr.is-target { background: #e6d9eb; outline-color: var(--link); }
 .lab-shell, .lab-stage, .lab-card { border-color: var(--rule-strong); background: var(--paper-light); }
-.lab-math { background: #e8dcc9; border-color: var(--rule-strong); }
+.lab-math { background: transparent; border-color: var(--rule-strong); }
 .not-found-art { width: 180px; margin: 25px 0; }
 .not-found-copy { max-width: 30rem; color: var(--muted); }
 
