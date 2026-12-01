@@ -1,0 +1,36 @@
+{% extends "blog_post.html" %}
+{% block head %}
+<link rel="stylesheet" href="{{ get_url(path='css/teach-ai.css', cachebust=true) }}">
+<script src="{{ get_url(path='js/teach-ai.js', cachebust=true) }}" defer></script>
+{% endblock head %}
+{% block content %}
+<article class="post teach-story">
+  <p class="teach-eyebrow">An experiment you can teach</p>
+  <h1 class="page__title">{{ page.title }}</h1>
+  <p class="teach-deck">A few cats. A few dogs. One very convincing mistake.</p>
+  <div class="prose">{{ page.content | safe }}</div>
+  <section id="teach-ai" class="teach-lab" aria-label="Teach a tiny classifier" aria-busy="true">
+    <p id="teach-loading" role="status">Opening the photo album…</p>
+  </section>
+  <noscript><p>This experiment needs JavaScript to train its tiny model in your browser. No photos or labels are uploaded.</p></noscript>
+  <section class="prose teach-after">
+    <h2>The mistake is in the lesson, not just the learner</h2>
+    <p>In the first album, every cat has pointed ears and every dog has hanging ears. Both “look at the ears” and “look at the muzzle” explain those examples. Our little learner chooses ears when the two clues tie. The lesson never gives it a reason not to.</p>
+    <p>A folded-ear cat and a fox break that coincidence. Adding different examples can change the winning rule without changing a line of the learning algorithm. That is the useful surprise: sometimes a better lesson matters more than a cleverer learner.</p>
+    <h2>What this does — and does not — prove</h2>
+    <p>This is <strong>shortcut learning</strong> in miniature: a convenient clue works in the examples but fails outside them. Real image models can also latch onto backgrounds, watermarks or hospital-specific markings instead of the intended subject. They do not necessarily make the same ear mistake as this toy.</p>
+    <p>We keep a fresh pair of photos aside until the end. Testing on examples used for teaching is like handing a student the answer sheet and then celebrating their exam score. Even a perfect score on our tiny fresh set is not proof of general intelligence.</p>
+    <details class="teach-method"><summary>Open the model’s notebook: how it actually works</summary>
+      <p>This is a real, small supervised-learning calculation, not a neural network and not a pixel-based animal recognizer. Each photograph comes with <strong>two human-written visual annotations</strong>: pointed ears, and a relatively short muzzle. The model receives those annotations and your labels, not the image pixels. A short muzzle is a deliberately coarse visual judgment, not a biological definition of a cat.</p>
+      <p>For each clue, the learner divides your labeled examples into two groups and counts the majority label in each. It chooses the clue making the fewest training mistakes. This is a depth-one decision tree, also called a decision stump. Equal errors favor ears; equal votes in a leaf favor “not a cat”. These rules are fixed and visible, not changed to force a story.</p>
+      <p>You can give any labels you want: wrong labels really do change its fitted rule. Nothing is sent to a server. The rule is recomputed locally every time you train. Reloading or resetting clears your lesson.</p>
+      <p>Smoothing, huge networks and extra compute are not being simulated here. This experiment isolates one small question: <em>do your examples distinguish the concept you meant from a shortcut?</em></p>
+    </details>
+    <h2>Try the lesson on a bigger claim</h2>
+    <p>When an AI demo looks extraordinary, ask: what examples taught it, what clues could give the game away, and who chose the test? You do not need to know how to train a giant model to ask those three questions.</p>
+    <p>Further reading: Geirhos and colleagues, <a href="https://www.nature.com/articles/s42256-020-00257-z">Shortcut learning in deep neural networks</a> (2020).</p>
+    <details class="teach-credits"><summary>Photo album · sources &amp; licenses</summary><p>Real photographs, sourced online and served locally for reliability. No AI-generated or hand-drawn animal pictures. Images are resized/compressed; source links identify the originals.</p><div id="teach-credits"></div></details>
+  </section>
+  <p class="post-back"><a href="{{ get_url(path='@/blog/_index.md') }}">← Blog</a></p>
+</article>
+{% endblock content %}
